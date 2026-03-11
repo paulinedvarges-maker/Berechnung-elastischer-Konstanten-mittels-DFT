@@ -1,0 +1,33 @@
+ &control
+    calculation='scf'
+    restart_mode='from_scratch',
+    pseudo_dir = '/home/varges/pseudos/lda/nc-sr-04_pw_standard_upf/',
+    outdir='outdir',
+    prefix='aln'
+    tprnfor = .true.
+    tstress = .true.
+    etot_conv_thr = 1d-8
+    forc_conv_thr = 1d-7
+ /
+ &system
+    ibrav=  4,
+    celldm(1) = 5.834076141,
+    celldm(3) = 1.586314215,
+    nat=  4, ntyp= 2,
+    ecutwfc =100.0, ecutrho = 800.0,
+ /
+ &electrons
+    conv_thr = 1d-9
+    diagonalization='cg'
+    mixing_beta = 0.7
+ /
+ATOMIC_SPECIES
+ Al  26.98 	Al.upf
+ N   14.007     N.upf
+ATOMIC_POSITIONS {crystal}
+Al   0.666666666666667   0.333333333333333   0.000000000000000 
+Al   0.333333333333333   0.666666666666667   0.500000000000000 
+ N   0.666666666666667   0.333333333333333   0.382100000000000 
+ N   0.333333333333333   0.666666666666667   0.882100000000000 
+K_POINTS {automatic}
+ 12 12 9 0 0 0

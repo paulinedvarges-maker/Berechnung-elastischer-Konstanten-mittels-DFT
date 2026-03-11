@@ -1,0 +1,72 @@
+    The output of ElaStic code                                              
+    Today is Thu Feb 19 15:22:01 2026
+
+    Symmetry of the second-order elastic constant matrix in Voigt notation. 
+    for, space group-number between 177 and 194, Hexagonal I structure.    
+
+               C11     C12     C13      0       0       0                  
+               C12     C11     C13      0       0       0                  
+               C13     C13     C33      0       0       0                  
+                0       0       0      C44      0       0                  
+                0       0       0       0      C44      0                  
+                0       0       0       0       0   (C11-C12)/2            
+
+    Elastic constant (stiffness) matrix in GPa:                             
+
+       400.0       143.2       115.8         0.0         0.0         0.0 
+       143.2       400.0       115.8         0.0         0.0         0.0 
+       115.8       115.8       367.1         0.0         0.0         0.0 
+         0.0         0.0         0.0       121.7         0.0         0.0 
+         0.0         0.0         0.0         0.0       121.7         0.0 
+         0.0         0.0         0.0         0.0         0.0       128.4 
+
+
+    Elastic compliance matrix in 1/GPa: 
+
+     0.00301    -0.00088    -0.00067     0.00000     0.00000     0.00000 
+    -0.00088     0.00301    -0.00067     0.00000     0.00000     0.00000 
+    -0.00067    -0.00067     0.00315     0.00000     0.00000     0.00000 
+     0.00000     0.00000     0.00000     0.00822     0.00000     0.00000 
+     0.00000     0.00000     0.00000     0.00000     0.00822     0.00000 
+     0.00000     0.00000     0.00000     0.00000     0.00000     0.00779 
+
+ %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+    Voigt bulk  modulus, B_V =   212.96  GPa
+    Voigt shear modulus, G_V =   127.19  GPa
+
+    Reuss bulk  modulus, B_R =   211.97  GPa
+    Reuss shear modulus, G_R =   126.87  GPa
+
+    Hill bulk  modulus,  B_H =   212.47  GPa
+    Hill shear modulus,  G_H =   127.03  GPa
+
+ %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+    Voigt Young modulus,  E_V =   318.22  GPa
+    Voigt Poisson ratio, nu_V =     0.25
+
+    Reuss Young modulus,  E_R =   317.30  GPa
+    Reuss Poisson ratio, nu_R =     0.25
+
+    Hill Young modulus,   E_H =   317.76  GPa
+    Hill Poisson ratio,  nu_H =     0.25
+
+ %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+    Elastic Anisotropy in polycrystalline, AVR =    0.127 %
+
+ %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+    Eigenvalues of elastic constant (stiffness) matrix:   
+
+           641.1
+           256.9
+           269.2
+           121.7
+           121.7
+           128.4
+
+    ... Have a G00D Day, Week, Month, Year, and Century (if you are lucky) ...    
+               Bye-Bye! Tschuess! Ciao! Poka! Zia Jian! KhodaHafez!             
+

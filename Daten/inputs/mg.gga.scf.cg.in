@@ -1,0 +1,31 @@
+ &control
+    calculation='scf'
+    restart_mode='from_scratch',
+    pseudo_dir = '/home/varges/pseudos/pbee/SSSP_1.3.0_PBE_efficiency/',
+    outdir='outdir',
+    prefix='mg'
+    tprnfor = .true.
+    tstress = .true.
+    etot_conv_thr = 1d-8
+    forc_conv_thr = 1d-7
+ /
+ &system
+    ibrav=  4,
+    celldm(1) = 6.03554678,
+    celldm(3) = 1.613770070,
+    nat=  2, ntyp= 1,
+    ecutwfc =100.0, ecutrho = 800,
+    occupations='smearing', smearing='marzari-vanderbilt', degauss=0.05
+ /
+ &electrons
+    conv_thr = 1d-9
+    diagonalization='cg'
+    mixing_beta = 0.7
+ /
+ATOMIC_SPECIES
+ Mg  24.305 Mg.pbe-n-kjpaw_psl.0.3.0.UPF
+ATOMIC_POSITIONS {crystal}
+Mg   0.333333333333333   0.666666666666667   0.250000000000000 
+Mg   0.666666666666667   0.333333333333333   0.750000000000000 
+K_POINTS {automatic}
+ 21 21 13 0 0 0
